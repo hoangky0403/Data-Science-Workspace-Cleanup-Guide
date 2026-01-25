@@ -7,7 +7,7 @@ A quick and safe guide to freeing up disk space (C: Drive) after completing Data
 
 ---
 
-## 1. The "Big Win": Clean Conda & Pip Cache
+## 1. Clean Conda & Pip Cache
 
 Every time you install a library, Conda and Pip save a copy of the installer. Over time, these accumulate to **Gigabytes** of hidden space. Deleting them is 100% safe—it removes the *installers*, not the tools you have currently installed.
 
@@ -77,7 +77,11 @@ If you are archiving a project, check for these generated folders inside your pr
 * **`logs/` or `runs/**`: If you used TensorFlow or PyTorch, these folders contain training history for TensorBoard. If you don't need to view the old training graphs again, delete them to save massive space.
 
 ---
+## 4. Restart your device (Optional)
+Restarting your device to keep everything up to date and close.
 
+
+---
 ## Safety Checklist
 
 * [ ] I have **not** deleted the `base` environment.
